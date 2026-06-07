@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN Task Management Web Application
 
 Full-stack Task Manager built with React, Vite, Node.js, Express, MongoDB, JWT authentication, and modern responsive styling.
@@ -149,3 +150,6 @@ All task routes are protected. Provide `Authorization: Bearer <token>` header.
 - Use `localStorage` for token persistence.
 - Frontend automatically attaches the JWT token to API requests.
 - Make sure backend server is running before using the frontend.
+=======
+# AvQuint-task
+>>>>>>> c164894b2684069b82216c6cf34a31d3a7aaeb6b
