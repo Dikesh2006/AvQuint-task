@@ -84,9 +84,11 @@ README.md
 ### Backend Environment Variables
 
 ```env
-MONGO_URI=mongodb://localhost:27017/task_manager_db
-JWT_SECRET=your_jwt_secret_here
+MONGO_URI=mongodb://127.0.0.1:27017/task-AVQUINT
+
+JWT_SECRET=efgnbgfdasdfvgbnnfdfgvbn
 PORT=5000
+
 ```
 
 ## Frontend Setup
